@@ -1,0 +1,18 @@
+# Secrets — NICHT auf GitHub pushen!
+telegram_config.json
+
+# Runtime-Dateien
+subscribers.json
+monitor_snapshot.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sonstiges
+.DS_Store

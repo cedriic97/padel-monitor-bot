@@ -1,0 +1,10 @@
+.git
+__pycache__
+*.pyc
+*.ipynb
+*.ipynb_checkpoints
+monitor_snapshot.json
+subscribers.json
+.env
+_*.py
+playtomic_config.json

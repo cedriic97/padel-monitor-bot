@@ -1,0 +1,60 @@
+{
+    "tenants": {
+        "Maba Padel": {
+            "tenant_id": "5bb4ad71-dbd9-499e-88fb-c9a5e7df6db6",
+            "timezone": "Europe/Berlin"
+        }
+    },
+    "courts": {
+        "Maba Padel": {
+            "Court 1": {
+                "id": "64103cb0-6f0b-4d1c-84b1-cb59d61da7a8",
+                "type": "indoor"
+            },
+            "Court 2": {
+                "id": "ce22c7e5-66aa-48d7-9abf-51630e3806c6",
+                "type": "indoor"
+            },
+            "Court 3": {
+                "id": "487a38b2-76a1-4ff5-a753-dd979ea30495",
+                "type": "indoor"
+            },
+            "Court 4": {
+                "id": "290f7aaa-eed2-4e77-a66c-422c2c873f7f",
+                "type": "indoor"
+            },
+            "Court 5": {
+                "id": "c7e016a0-45e6-4bd5-b11c-f7647f87082b",
+                "type": "indoor"
+            },
+            "Court 6": {
+                "id": "dccc2f5d-472c-42c1-bc4b-1fdc8896c596",
+                "type": "indoor"
+            },
+            "Court 7": {
+                "id": "fd18ae0f-2804-4f11-b248-3413b18fa5bd",
+                "type": "indoor"
+            },
+            "Court 8": {
+                "id": "17968348-68e6-46dc-a15b-337035351135",
+                "type": "indoor"
+            },
+            "Court 9": {
+                "id": "11589765-ce70-44e9-a7c1-d257f2c89c33",
+                "type": "indoor"
+            },
+            "Court 10": {
+                "id": "c1110cfb-350d-48e6-8669-57e432fe27c9",
+                "type": "outdoor"
+            },
+            "Court 11": {
+                "id": "75318066-28dd-40a1-8936-acb5cb61f652",
+                "type": "outdoor"
+            },
+            "Court 12": {
+                "id": "da5e34ea-c4e3-489d-8e99-a19de7933f10",
+                "type": "outdoor"
+            }
+        }
+    }
+}
